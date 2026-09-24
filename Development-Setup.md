@@ -4,8 +4,8 @@ Requires **Python 3.12 or newer**. Windows for the GUI and packaging work;
 the engine and its tests are platform-neutral.
 
 ```powershell
-git clone https://github.com/sajidbuet/OMRflow.git
-cd OMRflow
+git clone https://github.com/sajidbuet/OMRFlow.git
+cd OMRFlow
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -e ".[dev]"

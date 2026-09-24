@@ -16,7 +16,7 @@ cards](../images/omrflow-main-window.png)
 <sub>This screenshot predates the shell redesign: the stages, the panel and
 the cards are current, the two-band chrome above them is not. See *The
 application window* in the
-[README](https://github.com/sajidbuet/OMRflow#the-application-window).</sub>
+[README](https://github.com/sajidbuet/OMRFlow#the-application-window).</sub>
 
 > ### ⚠️ This is an Alpha release
 >
@@ -39,7 +39,7 @@ application window* in the
 | Understand a particular stage | [User Guide](User-Guide) |
 | Install a newer Alpha without losing work | [Upgrading OMRFlow](Upgrading-OMRFlow) |
 | Fix something that has gone wrong | [Troubleshooting](Troubleshooting) |
-| Report a problem | [SUPPORT.md](https://github.com/sajidbuet/OMRflow/blob/main/SUPPORT.md) |
+| Report a problem | [SUPPORT.md](https://github.com/sajidbuet/OMRFlow/blob/main/SUPPORT.md) |
 | Contribute code | [Contribution Guide](Contribution-Guide) |
 
 ## The workflow
@@ -96,6 +96,18 @@ implemented; the current work is Phase 11, which takes the application from
 See the [Development Roadmap](Development-Roadmap) for the detail, and
 [Release History](Release-History) for what has shipped.
 
+## Citation and archival
+
+Every OMRFlow release is archived on Zenodo.
+
+[![DOI](https://zenodo.org/badge/1371137095.svg)](https://doi.org/10.5281/zenodo.22943575)
+
+**DOI:** <https://doi.org/10.5281/zenodo.22943575>
+
+If you use OMRFlow in research, teaching, academic work, software, or another
+project, please cite the project using its Zenodo DOI. See
+[Citation](Citation) for a ready-made plain-text and BibTeX entry.
+
 ## Licence
 
-MIT. See [LICENSE](https://github.com/sajidbuet/OMRflow/blob/main/LICENSE).
+MIT. See [LICENSE](https://github.com/sajidbuet/OMRFlow/blob/main/LICENSE).
